@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <!-- Métadonnées de la page -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – François Gamaly Lopez</title>
+</head>
+
+<body>
+
+  <!-- ========== EN-TÊTE ========== -->
+  <header>
+    <h1>François Gamaly Lopez</h1>
+    <p><strong>Informaticien &amp; Développeur Web</strong> – Cayes, Haïti</p>
+  </header>
+
+  <hr />
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="projets.html">Projets</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <hr />
+
+  <!-- ========== CONTENU PRINCIPAL ========== -->
+  <main>
+
+    <h2>Me contacter</h2>
+    <p>Vous avez un projet ? N'hésitez pas à m'écrire via le formulaire ci-dessous.</p>
+
+    <!-- ========== FORMULAIRE DE CONTACT ========== -->
+    <section>
+      <h3>Formulaire de contact</h3>
+
+      <!--
+        action="#" : à remplacer par l'URL de traitement du formulaire
+        method="post" : envoie les données de façon sécurisée
+      -->
+      <form action="#" method="post">
+
+        <!-- Champ Nom -->
+        <label for="nom">Nom :</label><br />
+        <input
+          type="text"
+          id="nom"
+          name="nom"
+          placeholder="Votre nom"
+          required
+        /><br /><br />
+
+        <!-- Champ Prénom -->
+        <label for="prenom">Prénom :</label><br />
+        <input
+          type="text"
+          id="prenom"
+          name="prenom"
+          placeholder="Votre prénom"
+          required
+        /><br /><br />
+
+        <!-- Champ Email -->
+        <label for="email">Adresse e-mail :</label><br />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="exemple@email.com"
+          required
+        /><br /><br />
+
+        <!-- Champ Sujet -->
+        <label for="sujet">Sujet :</label><br />
+        <input
+          type="text"
+          id="sujet"
+          name="sujet"
+          placeholder="Sujet de votre message"
+          required
+        /><br /><br />
+
+        <!-- Champ Message -->
+        <label for="message">Message :</label><br />
+        <textarea
+          id="message"
+          name="message"
+          rows="6"
+          cols="40"
+          placeholder="Écrivez votre message ici..."
+          required
+        ></textarea><br /><br />
+
+        <!-- Cases à cocher – options -->
+        <fieldset>
+          <legend>Objet de la demande (plusieurs choix possibles) :</legend>
+
+          <input type="checkbox" id="opt1" name="options" value="creation-site" />
+          <label for="opt1">Création de site web</label><br />
+
+          <input type="checkbox" id="opt2" name="options" value="collaboration" />
+          <label for="opt2">Collaboration / Partenariat</label><br />
+
+          <input type="checkbox" id="opt3" name="options" value="stage" />
+          <label for="opt3">Offre de stage / Emploi</label><br />
+
+          <input type="checkbox" id="opt4" name="options" value="autre" />
+          <label for="opt4">Autre</label>
+        </fieldset>
+
+        <br />
+
+        <!-- Bouton d'envoi -->
+        <input type="submit" value="Envoyer le message" />
+        <input type="reset"  value="Réinitialiser" />
+
+      </form>
+    </section>
+
+    <hr />
+
+    <!-- ========== COORDONNÉES DIRECTES ========== -->
+    <section>
+      <h3>Mes coordonnées</h3>
+
+      <address>
+        <!-- Email cliquable -->
+        <p>
+          <strong>E-mail :</strong>
+          <a href="mailto:fgamalylopez@gmail.com">fgamalylopez@gmail.com</a>
+        </p>
+
+        <!-- Téléphone cliquable -->
+        <p>
+          <strong>Téléphone :</strong>
+          <a href="tel:+50933238338">+509 33 23 83 38</a>
+        </p>
+
+        <!-- WhatsApp cliquable -->
+        <p>
+          <strong>WhatsApp :</strong>
+          <a href="https://wa.me/50933238338" target="_blank" rel="noopener noreferrer">
+            +509 33 23 83 38
+          </a>
+        </p>
+
+        <!-- GitHub -->
+        <p>
+          <strong>GitHub :</strong>
+          <a href="https://github.com/Gamaly1" target="_blank" rel="noopener noreferrer">
+            github.com/Gamaly1
+          </a>
+        </p>
+
+        <!-- Localisation -->
+        <p>
+          <strong>Localisation :</strong> Cayes, Haïti
+        </p>
+      </address>
+    </section>
+
+    <!-- Lien retour accueil -->
+    <p><a href="index.html">&larr; Retour à l'accueil</a></p>
+
+  </main>
+
+  <hr />
+
+  <!-- ========== PIED DE PAGE ========== -->
+  <footer>
+    <p>Copyright &copy; 2026 François Gamaly Lopez – Tous droits réservés.</p>
+  </footer>
+
+</body>
+</html>
